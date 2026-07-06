@@ -1,0 +1,42 @@
+[
+  {
+    "id": "T1",
+    "name": "Recommendation Loop",
+    "description": "The algorithm keeps re-surfacing the same handful of artists/songs, so 'discovery' feels like a rewind of the user's own recent history.",
+    "share_of_reviews_pct": 34,
+    "avg_rating": 1.9,
+    "sample_review_ids": ["r001", "r004", "r016", "r019", "r020", "r034", "r049", "r051"]
+  },
+  {
+    "id": "T2",
+    "name": "Regional Language Gap",
+    "description": "Deep catalog exists but discovery layer is Bollywood-centric. Indie / folk / new-artist surfacing is near-zero for Tamil, Telugu, Bengali, Marathi, Punjabi, Bhojpuri, Assamese, Malayalam, Kannada.",
+    "share_of_reviews_pct": 32,
+    "avg_rating": 2.1,
+    "sample_review_ids": ["r003", "r006", "r010", "r012", "r014", "r022", "r027", "r033", "r036", "r046", "r055", "r059"]
+  },
+  {
+    "id": "T3",
+    "name": "No Mood / Context Input",
+    "description": "Users want to describe a mood, moment or activity in natural language (\"monsoon evening with chai\", \"road trip through Ooty at 6am\") but the app only exposes genre / language buckets.",
+    "share_of_reviews_pct": 18,
+    "avg_rating": 2.4,
+    "sample_review_ids": ["r013", "r021", "r025", "r029", "r032", "r047", "r052"]
+  },
+  {
+    "id": "T4",
+    "name": "Filter Bubble / No Serendipity",
+    "description": "Users explicitly ask for a mode that recommends OUTSIDE their usual taste. Current 'For You' collapses into their most-played sub-genre within a few sessions.",
+    "share_of_reviews_pct": 10,
+    "avg_rating": 2.3,
+    "sample_review_ids": ["r026", "r030", "r035", "r043", "r048"]
+  },
+  {
+    "id": "T5",
+    "name": "Weak Feedback / Profile Controls",
+    "description": "Skip is the only signal users have. No way to say \"stop this whole vibe\", switch profile between kids/adult, or exclude recently-played songs.",
+    "share_of_reviews_pct": 6,
+    "avg_rating": 2.2,
+    "sample_review_ids": ["r015", "r038", "r041", "r058", "r060"]
+  }
+]

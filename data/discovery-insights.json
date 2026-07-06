@@ -1,0 +1,186 @@
+{
+  "answers": [
+    {
+      "id": "Q1",
+      "question": "Why do users struggle to discover new music?",
+      "one_liner": "Every attempt to explore collapses back into their own 15 most-played songs — so they stop trying.",
+      "points": [
+        {
+          "text": "Recommendation surfaces have very short memory of user intent — skips are ignored, most-played sub-genre dominates within days.",
+          "citations": ["r004", "r019", "r030"]
+        },
+        {
+          "text": "'For You', 'Trending in your city' and 'Radio' collapse into the same top-100 within 3 tracks.",
+          "citations": ["r008", "r024", "r045"]
+        },
+        {
+          "text": "Discovery now happens on Reels & Shorts; Gaana is opened only to replay songs users found elsewhere.",
+          "citations": ["r056", "r033", "r030"]
+        }
+      ],
+      "so_what": "Users have not lost the desire to discover — they have lost trust that Gaana can help them do it."
+    },
+    {
+      "id": "Q2",
+      "question": "What are the most common frustrations with recommendations?",
+      "one_liner": "Three complaints repeat: same artists on loop, no way to describe a mood, and skip is the only feedback.",
+      "points": [
+        {
+          "text": "Same artist / album shows up back-to-back even after multiple skips.",
+          "citations": ["r002", "r004", "r034"]
+        },
+        {
+          "text": "No natural-language input for mood, moment, weather or activity — only genre buttons.",
+          "citations": ["r013", "r025", "r029", "r047"]
+        },
+        {
+          "text": "Feedback is limited to skip; no way to say 'stop this whole vibe' or 'do not recommend this album again'.",
+          "citations": ["r049", "r058"]
+        },
+        {
+          "text": "Regional listeners see Hindi content pushed into their feed regardless of preference.",
+          "citations": ["r003", "r006", "r041"]
+        }
+      ],
+      "so_what": "The feedback vocabulary users have is smaller than the feedback vocabulary they need."
+    },
+    {
+      "id": "Q3",
+      "question": "What listening behaviors are users trying to achieve?",
+      "one_liner": "Contextual, mood-driven, code-mixed listening — behaviors the current genre-first UI cannot represent.",
+      "points": [
+        {
+          "text": "Users describe listening in terms of *moments*: 'monsoon evening with chai', 'cooking', '6am drive through Ooty'.",
+          "citations": ["r013", "r025", "r029", "r052"]
+        },
+        {
+          "text": "Code-mixed language use is the norm — Tamil + English, Hindi + Punjabi — not a single-language filter.",
+          "citations": ["r041"]
+        },
+        {
+          "text": "Active desire to break out of the current taste bubble at least sometimes.",
+          "citations": ["r026", "r035", "r043"]
+        },
+        {
+          "text": "Hands-free / long-session listening — 'focus for 90 min without tapping anything'.",
+          "citations": ["r047"]
+        }
+      ],
+      "so_what": "Users want to describe a moment, not pick a genre."
+    },
+    {
+      "id": "Q4",
+      "question": "What causes users to repeatedly listen to the same content?",
+      "one_liner": "Every exploration attempt lands them back in Bollywood top-100, so they give up and replay saved playlists.",
+      "points": [
+        {
+          "text": "Collaborative-filtering recommender amplifies the user's most-played sub-genre.",
+          "citations": ["r026", "r034", "r038"]
+        },
+        {
+          "text": "'Made for You' / 'Radio' surfaces contain 40%+ overlap with yesterday's session — same songs, different order.",
+          "citations": ["r015", "r016"]
+        },
+        {
+          "text": "Users learn that 'exploring' is a bad bet and stop opening exploration surfaces entirely.",
+          "citations": ["r030", "r044"]
+        },
+        {
+          "text": "Gaana becomes a *jukebox* — the discovery job has migrated to Reels / Shorts.",
+          "citations": ["r056", "r033"]
+        }
+      ],
+      "so_what": "Repeat listening is a symptom of a broken discovery layer, not a preference."
+    },
+    {
+      "id": "Q5",
+      "question": "Which user segments experience different discovery challenges?",
+      "one_liner": "Regional-language, Tier-2/3, multilingual users suffer worst — deep catalog exists, but the UI is Hindi-first.",
+      "points": [
+        {
+          "text": "Tamil / Bengali / Malayalam / Punjabi / Bhojpuri / Assamese listeners: indie & folk catalog exists on Gaana but is algorithmically invisible.",
+          "citations": ["r001", "r006", "r010", "r022", "r036", "r046", "r057", "r059"]
+        },
+        {
+          "text": "Multi-language listeners get single-language recommendations — the algorithm cannot mix Tamil + English + Hindi in one session.",
+          "citations": ["r041"]
+        },
+        {
+          "text": "Kids' listening on a shared account pollutes the adult profile — no per-context switching.",
+          "citations": ["r060"]
+        },
+        {
+          "text": "Retro-only listeners (60s–80s Hindi) get modern remixes pushed into their feed.",
+          "citations": ["r038"]
+        }
+      ],
+      "so_what": "The pain is asymmetric — solving it for regional Tier-2/3 users is where AI adds the most product value."
+    },
+    {
+      "id": "Q6",
+      "question": "What unmet needs emerge consistently across reviews?",
+      "one_liner": "Five unmet needs. Each maps to one Rasa AI feature — see the mapping below.",
+      "points": [
+        {
+          "text": "Describe a mood or moment in natural language and get music for it.",
+          "citations": ["r013", "r025", "r029", "r052"]
+        },
+        {
+          "text": "Explicit *serendipity mode* — recommendations outside the usual taste.",
+          "citations": ["r026", "r035", "r043"]
+        },
+        {
+          "text": "A refresh of regional indie / folk catalog surfacing.",
+          "citations": ["r014", "r022", "r033", "r036", "r055"]
+        },
+        {
+          "text": "Feedback beyond skip — 'don't recommend this album individually again', 'stop this whole vibe today'.",
+          "citations": ["r049", "r058"]
+        },
+        {
+          "text": "Human-readable *why* explanations for each recommendation — turn the black box into a conversation.",
+          "citations": ["r021", "r035"]
+        }
+      ],
+      "so_what": "Every unmet need above is either impossible or awkward for classical CF — and native for an LLM-driven agent."
+    }
+  ],
+  "mapping": [
+    {
+      "insight": "Users think in moods, not genres",
+      "citations": ["r013", "r025", "r029", "r052"],
+      "feature": "Free-form mood input (any language, Hinglish/Tanglish welcome)",
+      "why_ai": "LLMs parse 'monsoon evening with chai' into mood=calm, weather=rain, tempo=low. CF recommenders cannot read free-form text."
+    },
+    {
+      "insight": "Regional-language discovery is Bollywood-first",
+      "citations": ["r006", "r010", "r022", "r036"],
+      "feature": "Language-lock + language-lean detection (2+ picks in stated language)",
+      "why_ai": "Catalog-first prompting lets us enforce language constraints track-by-track without waiting on interaction data."
+    },
+    {
+      "insight": "Filter bubble kills exploration",
+      "citations": ["r026", "r030", "r035", "r043"],
+      "feature": "Serendipity Pick — 1 of every 5 tracks is intentionally outside the cluster",
+      "why_ai": "You can *instruct* an LLM to pick outside the top language/mood cluster. CF has no notion of 'the opposite of this user's taste'."
+    },
+    {
+      "insight": "Users want to know why a track was picked",
+      "citations": ["r021", "r035"],
+      "feature": "Per-track 'why' explanation string, plus a live Discovery Score (0-100)",
+      "why_ai": "LLMs produce human-readable justifications for free. CF can only expose an opaque similarity number."
+    },
+    {
+      "insight": "Long-tail regional artists get starved by CF",
+      "citations": ["r014", "r022", "r055", "r059"],
+      "feature": "Hard system-prompt bias toward popularity < 40 tracks in the candidate set",
+      "why_ai": "LLM does not need interaction history to reason about a track. It reasons from mood + language + tags. Cold-start is a non-issue."
+    },
+    {
+      "insight": "Feedback is limited to skip",
+      "citations": ["r049", "r058"],
+      "feature": "Conversational refinement (v2) — 'make it more late-night, less sad'",
+      "why_ai": "Multi-turn LLM conversation is native; adding it to a CF system requires re-training every session."
+    }
+  ]
+}
